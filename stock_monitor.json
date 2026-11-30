@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T03:50:05.559841+08:00",
+  "updated_at": "2026-12-01T04:27:18.560183+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 5,
+  "count": 11,
   "data": [
     {
       "code": "605255",
@@ -9,7 +9,31 @@
       "market": "SH",
       "start": "2026-11-19",
       "end": "2026-12-02",
-      "days_left": 4
+      "days_left": 1
+    },
+    {
+      "code": "920575",
+      "name": "*ST康乐",
+      "market": "BJ",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "days_left": 3
+    },
+    {
+      "code": "920090",
+      "name": "*ST同辉",
+      "market": "BJ",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "days_left": 3
+    },
+    {
+      "code": "920023",
+      "name": "*ST田野",
+      "market": "BJ",
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "days_left": 3
     },
     {
       "code": "002148",
@@ -17,7 +41,7 @@
       "market": "SZ",
       "start": "2026-11-25",
       "end": "2026-12-08",
-      "days_left": 10
+      "days_left": 7
     },
     {
       "code": "688066",
@@ -25,7 +49,7 @@
       "market": "SH",
       "start": "2026-11-26",
       "end": "2026-12-09",
-      "days_left": 11
+      "days_left": 8
     },
     {
       "code": "002685",
@@ -33,7 +57,7 @@
       "market": "SZ",
       "start": "2026-11-26",
       "end": "2026-12-09",
-      "days_left": 11
+      "days_left": 8
     },
     {
       "code": "600180",
@@ -41,7 +65,31 @@
       "market": "SH",
       "start": "2026-11-27",
       "end": "2026-12-10",
-      "days_left": 12
+      "days_left": 9
+    },
+    {
+      "code": "301391",
+      "name": "卡莱特",
+      "market": "SZ",
+      "start": "2026-11-30",
+      "end": "2026-12-11",
+      "days_left": 10
+    },
+    {
+      "code": "002771",
+      "name": "真视通",
+      "market": "SZ",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "days_left": 13
+    },
+    {
+      "code": "002242",
+      "name": "九阳股份",
+      "market": "SZ",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "days_left": 13
     }
   ]
 }
