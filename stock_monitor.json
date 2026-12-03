@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T17:19:00.279537+08:00",
+  "updated_at": "2026-12-03T21:09:49.010245+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 13,
+  "count": 12,
   "data": [
     {
       "code": "920575",
@@ -50,14 +50,6 @@
       "start": "2026-11-26",
       "end": "2026-12-09",
       "days_left": 6
-    },
-    {
-      "code": "600180",
-      "name": "*ST瑞茂",
-      "market": "SH",
-      "start": "2026-11-27",
-      "end": "2026-12-10",
-      "days_left": 7
     },
     {
       "code": "301391",
