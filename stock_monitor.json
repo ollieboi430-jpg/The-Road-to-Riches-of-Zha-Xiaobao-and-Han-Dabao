@@ -1,47 +1,15 @@
 {
-  "updated_at": "2026-12-11T12:14:06.255725+08:00",
+  "updated_at": "2026-12-12T08:43:25.780797+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 12,
+  "count": 8,
   "data": [
-    {
-      "code": "920575",
-      "name": "*ST康乐",
-      "market": "BJ",
-      "start": "2026-12-07",
-      "end": "2026-12-11",
-      "days_left": 0
-    },
-    {
-      "code": "920090",
-      "name": "*ST同辉",
-      "market": "BJ",
-      "start": "2026-12-07",
-      "end": "2026-12-11",
-      "days_left": 0
-    },
-    {
-      "code": "920023",
-      "name": "*ST田野",
-      "market": "BJ",
-      "start": "2026-12-07",
-      "end": "2026-12-11",
-      "days_left": 0
-    },
-    {
-      "code": "301391",
-      "name": "卡莱特",
-      "market": "SZ",
-      "start": "2026-11-30",
-      "end": "2026-12-11",
-      "days_left": 0
-    },
     {
       "code": "002771",
       "name": "真视通",
       "market": "SZ",
       "start": "2026-12-01",
       "end": "2026-12-14",
-      "days_left": 3
+      "days_left": 2
     },
     {
       "code": "002242",
@@ -49,7 +17,7 @@
       "market": "SZ",
       "start": "2026-12-01",
       "end": "2026-12-14",
-      "days_left": 3
+      "days_left": 2
     },
     {
       "code": "603272",
@@ -57,7 +25,7 @@
       "market": "SH",
       "start": "2026-12-02",
       "end": "2026-12-15",
-      "days_left": 4
+      "days_left": 3
     },
     {
       "code": "605255",
@@ -65,7 +33,7 @@
       "market": "SH",
       "start": "2026-12-03",
       "end": "2026-12-16",
-      "days_left": 5
+      "days_left": 4
     },
     {
       "code": "603378",
@@ -73,7 +41,7 @@
       "market": "SH",
       "start": "2026-12-03",
       "end": "2026-12-16",
-      "days_left": 5
+      "days_left": 4
     },
     {
       "code": "603030",
@@ -81,7 +49,7 @@
       "market": "SH",
       "start": "2026-12-04",
       "end": "2026-12-17",
-      "days_left": 6
+      "days_left": 5
     },
     {
       "code": "600180",
@@ -89,7 +57,7 @@
       "market": "SH",
       "start": "2026-12-04",
       "end": "2026-12-17",
-      "days_left": 6
+      "days_left": 5
     },
     {
       "code": "600053",
@@ -97,7 +65,7 @@
       "market": "SH",
       "start": "2026-12-10",
       "end": "2026-12-23",
-      "days_left": 12
+      "days_left": 11
     }
   ]
 }
