@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:22:22.445777+08:00",
+  "updated_at": "2026-12-16T11:04:37.324237+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
   "count": 9,
   "data": [
@@ -9,7 +9,7 @@
       "market": "SH",
       "start": "2026-12-03",
       "end": "2026-12-16",
-      "days_left": 1
+      "days_left": 0
     },
     {
       "code": "603378",
@@ -17,7 +17,7 @@
       "market": "SH",
       "start": "2026-12-03",
       "end": "2026-12-16",
-      "days_left": 1
+      "days_left": 0
     },
     {
       "code": "603030",
@@ -25,7 +25,7 @@
       "market": "SH",
       "start": "2026-12-04",
       "end": "2026-12-17",
-      "days_left": 2
+      "days_left": 1
     },
     {
       "code": "600180",
@@ -33,7 +33,7 @@
       "market": "SH",
       "start": "2026-12-04",
       "end": "2026-12-17",
-      "days_left": 2
+      "days_left": 1
     },
     {
       "code": "920575",
@@ -41,7 +41,7 @@
       "market": "BJ",
       "start": "2026-12-14",
       "end": "2026-12-18",
-      "days_left": 3
+      "days_left": 2
     },
     {
       "code": "920090",
@@ -49,7 +49,7 @@
       "market": "BJ",
       "start": "2026-12-14",
       "end": "2026-12-18",
-      "days_left": 3
+      "days_left": 2
     },
     {
       "code": "920023",
@@ -57,7 +57,7 @@
       "market": "BJ",
       "start": "2026-12-14",
       "end": "2026-12-18",
-      "days_left": 3
+      "days_left": 2
     },
     {
       "code": "600053",
@@ -65,7 +65,7 @@
       "market": "SH",
       "start": "2026-12-10",
       "end": "2026-12-23",
-      "days_left": 8
+      "days_left": 7
     },
     {
       "code": "688130",
@@ -73,7 +73,7 @@
       "market": "SH",
       "start": "2026-12-15",
       "end": "2026-12-28",
-      "days_left": 13
+      "days_left": 12
     }
   ]
 }
