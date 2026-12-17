@@ -1,24 +1,8 @@
 {
-  "updated_at": "2026-12-17T04:11:35.640754+08:00",
+  "updated_at": "2026-12-17T22:32:20.334821+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 8,
+  "count": 6,
   "data": [
-    {
-      "code": "603030",
-      "name": "全筑股份",
-      "market": "SH",
-      "start": "2026-12-04",
-      "end": "2026-12-17",
-      "days_left": 0
-    },
-    {
-      "code": "600180",
-      "name": "*ST瑞茂",
-      "market": "SH",
-      "start": "2026-12-04",
-      "end": "2026-12-17",
-      "days_left": 0
-    },
     {
       "code": "920575",
       "name": "*ST康乐",
