@@ -1,16 +1,8 @@
 {
-  "updated_at": "2026-12-23T01:52:33.470217+08:00",
+  "updated_at": "2026-12-23T23:05:13.048167+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 6,
+  "count": 5,
   "data": [
-    {
-      "code": "600053",
-      "name": "*ST九鼎",
-      "market": "SH",
-      "start": "2026-12-10",
-      "end": "2026-12-23",
-      "days_left": 0
-    },
     {
       "code": "920575",
       "name": "*ST康乐",
