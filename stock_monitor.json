@@ -1,16 +1,8 @@
 {
-  "updated_at": "2026-12-30T02:38:13.923098+08:00",
+  "updated_at": "2026-12-30T23:26:55.544718+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 6,
+  "count": 5,
   "data": [
-    {
-      "code": "605255",
-      "name": "天普股份",
-      "market": "SH",
-      "start": "2026-12-17",
-      "end": "2026-12-30",
-      "days_left": 0
-    },
     {
       "code": "920575",
       "name": "*ST康乐",
