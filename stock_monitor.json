@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-12-31T02:19:32.196274+08:00",
+  "updated_at": "2026-12-31T23:37:03.091745+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
-  "count": 6,
+  "count": 3,
   "data": [
-    {
-      "code": "920575",
-      "name": "*ST康乐",
-      "market": "BJ",
-      "start": "2026-12-28",
-      "end": "2026-12-31",
-      "days_left": 0
-    },
-    {
-      "code": "920090",
-      "name": "*ST同辉",
-      "market": "BJ",
-      "start": "2026-12-28",
-      "end": "2026-12-31",
-      "days_left": 0
-    },
-    {
-      "code": "920023",
-      "name": "*ST田野",
-      "market": "BJ",
-      "start": "2026-12-28",
-      "end": "2026-12-31",
-      "days_left": 0
-    },
     {
       "code": "688130",
       "name": "*ST晶华",
