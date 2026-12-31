@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:37:03.091745+08:00",
+  "updated_at": "2027-01-01T02:29:54.736004+08:00",
   "source": "mobappconfig.securities.eastmoney.com/emcfg/stock_monitor.json",
   "count": 3,
   "data": [
@@ -9,7 +9,7 @@
       "market": "SH",
       "start": "2026-12-29",
       "end": "2027-01-12",
-      "days_left": 12
+      "days_left": 11
     },
     {
       "code": "688066",
@@ -17,7 +17,7 @@
       "market": "SH",
       "start": "2026-12-30",
       "end": "2027-01-13",
-      "days_left": 13
+      "days_left": 12
     },
     {
       "code": "605255",
@@ -25,7 +25,7 @@
       "market": "SH",
       "start": "2026-12-31",
       "end": "2027-01-14",
-      "days_left": 14
+      "days_left": 13
     }
   ]
 }
